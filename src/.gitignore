@@ -1,0 +1,9 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+data/company_docs/
+
+.faiss/
+.env
